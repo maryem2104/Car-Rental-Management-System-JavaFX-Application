@@ -1,0 +1,39 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------< car_rental_book_and_manage:car_rental_book_and_manage >--------
+[INFO] Building car_rental_book_and_manage 1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] 6 problems were encountered while building the effective model for org.openjfx:javafx-controls:jar:21.0.2 during dependency collection step for project (use -X to see details)
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ car_rental_book_and_manage ---
+[INFO] Deleting C:\Users\ravel\Desktop\Car Rental\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ car_rental_book_and_manage ---
+[INFO] Copying 39 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.8.0:compile (default-compile) @ car_rental_book_and_manage ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 49 source files to C:\Users\ravel\Desktop\Car Rental\target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/ravel/Desktop/Car Rental/src/main/java/car_rental_book_and_manage/Objects/ReservationDB.java:[427,3] illegal start of expression
+[INFO] 1 error
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.580 s
+[INFO] Finished at: 2025-05-17T09:26:25+01:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.0:compile (default-compile) on project car_rental_book_and_manage: Compilation failure
+[ERROR] /C:/Users/ravel/Desktop/Car Rental/src/main/java/car_rental_book_and_manage/Objects/ReservationDB.java:[427,3] illegal start of expression
+[ERROR] 
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
